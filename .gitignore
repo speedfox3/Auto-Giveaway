@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# Playwright cache
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# Configuración local
+config.json
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db

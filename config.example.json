@@ -1,0 +1,5 @@
+{
+    "debug_port": 9222,
+    "delay": 2,
+    "timeout": 10000
+}
